@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\quanlysinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\admin\\source\\repos\\quanlysinhvien\\quanlysinhvien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\quanlysinhvien\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\quanlysinhvien\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\quanlysinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\quanlysinhvien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E0A96FD-4D2E-40AC-9403-7CC5545ABB5B}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SinhVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\SinhVien.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\SinhVien.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien\\SinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:28:21.845Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\DangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:07:15.58Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LopHoc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\LopHoc.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\LopHoc.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\LopHoc.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien\\LopHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T08:46:50.96Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LopHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\LopHoc.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\LopHoc.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\LopHoc.cs",
+              "RelativeToolTip": "QuanLySinhVien\\LopHoc.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADgvzAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T08:55:23.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\DangNhap.cs",
+              "RelativeToolTip": "QuanLySinhVien\\DangNhap.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswDAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:46:00.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\SinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\SinhVien.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\QuanLySinhVien\\QuanLySinhVien\\SinhVien.cs",
+              "RelativeToolTip": "QuanLySinhVien\\SinhVien.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwA4AAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:32:53.434Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
