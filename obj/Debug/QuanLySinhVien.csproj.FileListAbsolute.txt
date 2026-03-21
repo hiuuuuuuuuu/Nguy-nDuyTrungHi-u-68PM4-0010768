@@ -11,3 +11,17 @@ C:\Users\Admin\source\repos\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVi
 C:\Users\Admin\source\repos\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.SinhVien.resources
 C:\Users\Admin\source\repos\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.DangNhap.resources
 C:\Users\Admin\source\repos\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.LopHoc.resources
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.exe.config
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.DangNhap.resources
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.LopHoc.resources
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.SinhVien.resources
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.Properties.Resources.resources
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.exe
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.pdb
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\bin\Debug\QuanLySinhVien.exe.config
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\bin\Debug\QuanLySinhVien.exe
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\bin\Debug\QuanLySinhVien.pdb
+C:\Users\Admin\Downloads\QuanLySinhVien\QuanLySinhVien\obj\Debug\QuanLySinhVien.Demo.resources

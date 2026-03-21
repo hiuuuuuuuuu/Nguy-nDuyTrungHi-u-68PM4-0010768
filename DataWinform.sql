@@ -8,6 +8,15 @@ GO
 IF OBJECT_ID('LopHoc', 'U') IS NOT NULL
     DROP TABLE LopHoc
 GO
+IF OBJECT_ID('Nganh', 'U') IS NOT NULL
+    DROP TABLE Nganh
+GO
+
+CREATE TABLE Nganh
+(
+    MaNganh NVARCHAR(20) PRIMARY KEY,
+    TenNganh NVARCHAR(100)
+)
 CREATE TABLE LopHoc
 (
     MaLop NVARCHAR(20) PRIMARY KEY,
@@ -45,10 +54,16 @@ VALUES
 (N'SV001', N'Nguyễn Minh Đức',  N'CNTT01', N'0912345671', N'Công nghệ thông tin', N'Nam'),
 (N'SV002', N'Trần Thu Hà',      N'CNTT01', N'0912345672', N'Công nghệ thông tin', N'Nữ'),
 (N'SV003', N'Lê Hoàng Nam',     N'CNTT02', N'0912345673', N'Công nghệ thông tin', N'Nam'),
+(N'SV006', N'Nguyễn Khánh Linh',N'QTKD01', N'0912345676', N'Quản trị kinh doanh', N'Nữ'),
 (N'SV004', N'Phạm Ngọc Anh',    N'CNTT02', N'0912345674', N'Công nghệ thông tin', N'Nữ'),
 (N'SV005', N'Đỗ Thanh Tùng',    N'KT01',   N'0912345675', N'Kế toán',             N'Nam'),
-(N'SV006', N'Nguyễn Khánh Linh',N'QTKD01', N'0912345676', N'Quản trị kinh doanh', N'Nữ')
+(N'SV007', N'Nguyễn Khánh',N'QTKD01', N'0912345676', N'Quản trị kinh doanh', N'Nữ')
 GO
-
+INSERT INTO Nganh VALUES
+('CNTT', N'Công nghệ thông tin'),
+('KT', N'Kế toán'),
+('QTKD', N'Quản trị kinh doanh')
+GO
 SELECT * FROM LopHoc
 SELECT * FROM SinhVien
+SELECT * FROM Nganh

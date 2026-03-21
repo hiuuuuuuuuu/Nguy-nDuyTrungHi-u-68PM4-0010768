@@ -29,7 +29,7 @@ namespace QuanLySinhVien
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if(textBox1.Text == "hieundt" && textBox2.Text == "0010768" )
+            if (textBox1.Text == "hieundt" && textBox2.Text == "0010768")
             {
                 if (radioButton1.Checked)
                 {
@@ -46,7 +46,7 @@ namespace QuanLySinhVien
             }
             else
             {
-                MessageBox.Show(" Nhập đúng User/Pass ở góc dưới bên phải !");
+                MessageBox.Show(" Nhập đúng User/Pass ghi ở đầu trang Hướng dẫn sử dụng !");
             }
         }
 
@@ -63,6 +63,13 @@ namespace QuanLySinhVien
         private void checkBox2_CheckedChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Demo dm = new Demo();
+            dm.Show();
+            this.Hide();
         }
     }
 }
